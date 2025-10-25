@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    margin: 20px;
+}
+.one{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.one__title{
+    color: white;
+}
+.one__desc a{
+    color: antiquewhite;
+}
+.one__desc:hover a{
+    color: skyblue;
+}
+.ice{
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: space-around;
+   
+}
+.two{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 194px;
+     border: solid black 5px;
+     justify-content: center;
+}
+.two__desc{
+   padding-bottom: 5px;
+}
+.three{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 196px;
+    margin-left: 20px;
+     border: solid black 5px;
+     justify-content: center;
+}
+.three__desc{
+    padding-bottom: 5px;
+}
+.four__image{
+    height: 260px;
+    width: 200px;
+}
+.four{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 200px;
+    margin-left: 20px;
+     border: solid black 5px;
+     justify-content: center
+}
+.four__desc{
+    padding-bottom: 5px;
+}
+.two__button{
+    background-color: black;
+    color: antiquewhite;
+    border: solid grey 2px;
+}
+.two__button:hover{
+    background-color: skyblue;
+    color: black;
+}
+.three__button{
+    background-color: black;
+    color: antiquewhite;
+  border: solid grey 2px;
+}
+.three__button:hover{
+    background-color: skyblue;
+    color: black;
+}
+.four__button{
+    background-color: black;
+    color: antiquewhite;
+   border: solid grey 2px;
+}
+.four__button:hover{
+    background-color: skyblue;
+    color: black;
+}
+.five{
+    display: flex;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+.five__button{
+    background-color: orange;
+    border: none;
+    display: inline-block;
+    width: 450px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.five__title{
+    margin-bottom: 5px;
+}
+.five__button:hover{
+    background-color: skyblue;
+}
